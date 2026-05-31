@@ -1,0 +1,24 @@
+GreenSweep Standards - License
+
+SPDX-License-Identifier: CC-BY-4.0
+
+The specification text in this repository (including the Impact Receipt &
+Public Ledger Standard and accompanying documentation) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, even
+commercially, provided you give appropriate credit, link to the license, and
+indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+Attribution: "GreenSweep Standards" by GreenSweep (Byron Fuller and
+Hiram Powers-Heaven), https://github.com/greensweep-foundation/standards
+
+---
+
+Reference implementation code, when added to this repository, is licensed
+separately under the Apache License 2.0. Such code will carry its own LICENSE
+or SPDX headers at the point of inclusion. In case of conflict, the license
+noted in the relevant source file governs that file.
